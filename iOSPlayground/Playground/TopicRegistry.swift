@@ -16,5 +16,13 @@ enum TopicRegistry {
         ) {
             SwiftDataCrudView()
         },
+        PlaygroundTopic(
+            id: "video-player-basics",
+            title: "Video Player Basics",
+            description: "Play a bundled local MP4 or remote MP4/HLS streams with AVKit's VideoPlayer, custom AVPlayer controls, scrubbing, rate, looping, and error handling.",
+            systemImage: "play.rectangle.fill"
+        ) {
+            VideoPlayerTopicView()
+        },
     ]
 }
