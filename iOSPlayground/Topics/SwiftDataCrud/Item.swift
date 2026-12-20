@@ -1,6 +1,6 @@
 //
 //  Item.swift
-//  hello_world
+//  iOSPlayground
 //
 //  Created by Shubham A on 12/12/26.
 //
@@ -11,7 +11,7 @@ import SwiftData
 @Model
 final class Item {
     var timestamp: Date
-    
+
     init(timestamp: Date) {
         self.timestamp = timestamp
     }

@@ -1,16 +1,17 @@
 //
-//  hello_worldApp.swift
-//  hello_world
+//  iOSPlaygroundApp.swift
+//  iOSPlayground
 //
 //  Created by Shubham A on 12/12/26.
 //
 
-import SwiftUI
 import SwiftData
+import SwiftUI
 
 @main
-struct hello_worldApp: App {
+struct iOSPlaygroundApp: App {
     var sharedModelContainer: ModelContainer = {
+        // Register additional SwiftData @Model types here when new topics need persistence.
         let schema = Schema([
             Item.self,
         ])
